@@ -1,0 +1,7 @@
+services:
+  ticketing:
+    build: .
+    environment:
+      RUST_LOG: info
+    ports:
+      - "8085:8085"
